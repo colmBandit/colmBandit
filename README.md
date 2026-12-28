@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.jpg" width="100%" alt="Malcolm Mmari, backend engineer in Nairobi" />
+  <a href="https://malcolmmmari.onrender.com/"><img src="./assets/header.jpg" width="100%" alt="Malcolm Mmari, backend engineer in Nairobi. Opens the portfolio." /></a>
 </p>
 
 ```ts
@@ -49,7 +49,7 @@ const malcolm = {
 
 ## Let's work together
 
-[Email](mailto:malcolmhnr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/malcolm-mmari-7346032a9/)
+[Portfolio](https://malcolmmmari.onrender.com/) · [Email](mailto:malcolmhnr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/malcolm-mmari-7346032a9/)
 
 <p align="center">
   <picture>
