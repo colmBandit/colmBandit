@@ -1,75 +1,59 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Malcolm Mmari — Backend Engineer" />
+  <img src="./assets/header.jpg" width="100%" alt="Malcolm Mmari, backend engineer in Nairobi" />
 </p>
 
 ```ts
 const malcolm = {
-  role:       "Backend Engineer",
-  building:   "since Oct 2025",
-  basedIn:    "East Africa 🌍",
-  founderOf:  "Mal-X Technologies",
-  focus:      ["REST APIs", "auth & RBAC", "system design", "AI integration"],
-  learning:   ["distributed systems", "Docker", "production AI"],
-  openTo:     ["backend roles", "freelance", "open source"],
+  role:       "Backend developer at GGL Technologies",
+  since:      "Oct 2025",
+  basedIn:    "Nairobi, Kenya",
+  buildsWith: ["TypeScript", "Node.js", "NestJS", "Express", "PostgreSQL",
+               "Prisma", "MongoDB", "Angular", "React"],
+  openTo:     ["backend roles", "contracts"],
   philosophy: "build first, refine continuously",
 };
 ```
 
-<h3><code>$ git log --contributions</code></h3>
+## What I've built
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=colmBandit&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=3fb950&currStreakNum=e6edf3&currStreakLabel=3fb950&sideNums=e6edf3&sideLabels=8b949e&dates=8b949e" width="100%" alt="GitHub contribution streak" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/filtern.jpg" width="100%" alt="Filtern's home page" />
+      <h3>Filtern</h3>
+      <p>Document control for teams. Every change is a new version, and nobody approves their own work.</p>
+      <p><sub>NestJS, PostgreSQL, Prisma, Angular<br />Getting ready to launch, private code</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/kubali.jpg" width="100%" alt="Kubali's home page" />
+      <h3>Kubali</h3>
+      <p>Contracts for freelancers. The AI only suggests, the owner decides, and code checks every sum.</p>
+      <p><sub>TypeScript, Next.js, React<br />In development, private code</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/colmBandit/Skylog"><img src="./assets/skylog.jpg" width="100%" alt="SkyLog's home page" /></a>
+      <h3><a href="https://github.com/colmBandit/Skylog">SkyLog</a></h3>
+      <p>A flight logbook for pilots. My first official school project, which introduced me to software engineering.</p>
+      <p><sub>Node.js, Express, MongoDB, React</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/colmBandit/InApply"><img src="./assets/inapply.jpg" width="100%" alt="InApply's home page" /></a>
+      <h3><a href="https://github.com/colmBandit/InApply">InApply</a></h3>
+      <p>Upload a CV, and it finds jobs that match your skills. It taught me to write down what I did and why.</p>
+      <p><sub>Node.js, Express, MongoDB, React</sub></p>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=colmBandit&theme=github_dark" width="100%" alt="Contribution calendar and profile details" />
-</p>
+## Let's work together
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=colmBandit&bg_color=0d1117&color=8b949e&title_color=58a6ff&line=58a6ff&point=3fb950&area=true&area_color=58a6ff&hide_border=true&radius=10&custom_title=Daily%20contributions" width="100%" alt="Daily contribution activity graph" />
-</p>
+[Email](mailto:malcolmhnr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/malcolm-mmari-7346032a9/)
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/colmBandit/colmbandit/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/colmBandit/colmbandit/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/colmBandit/colmbandit/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
+    <img src="https://raw.githubusercontent.com/colmBandit/colmbandit/output/github-snake.svg" width="100%" alt="A snake eating my contribution graph" />
   </picture>
 </p>
-
-<h3><code>$ analytics --stats --languages --time</code></h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=colmBandit&show_icons=true&include_all_commits=true&count_private=true&show=prs_merged,reviews&rank_icon=github&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950&border_color=30363d&border_radius=10" height="190" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=colmBandit&layout=compact&langs_count=8&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950&border_color=30363d&border_radius=10" height="190" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=colmBandit&theme=github_dark&utcOffset=3" width="49%" alt="Commits by hour of day" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=colmBandit&theme=github_dark" width="49%" alt="Languages by commit count" />
-</p>
-
-<h3><code>$ ls ~/stack</code></h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,express,prisma,postgres,mysql,mongodb,react,docker,git,postman,vercel&theme=dark&perline=14" alt="TypeScript, JavaScript, Python, Node.js, Express, Prisma, PostgreSQL, MySQL, MongoDB, React, Docker, Git, Postman, Vercel" />
-</p>
-
-<h3><code>$ curl localhost/projects</code></h3>
-
-<!-- TODO: point each route at its repo, e.g. https://github.com/colmBandit/<repo-name> -->
-
-| Method | Route | What you get |
-| :--- | :--- | :--- |
-| `GET` | [`/projects/rbac-api`](#) | **Role & Privilege Management API**: users, roles and fine-grained permissions |
-| `GET` | [`/projects/rest-services`](#) | **Modular REST services**: clean, reusable backend architecture |
-| `GET` | [`/projects/full-stack`](#) | **Backend-first apps**: products where the server logic drives the design |
-| `POST` | [`/experiments/ai`](#) | **AI integrations**: wiring LLM APIs into real features |
-| `GET` | [`/mal-x`](#) | **Mal-X Technologies**: my studio building software for real clients |
-
-<h3><code>$ ping malcolm</code></h3>
-
-<!-- TODO: add your real links, e.g. [LinkedIn](https://linkedin.com/in/...) · [Email](mailto:...) -->
-Got a backend problem, a project or a role in mind? Reach out at [github.com/colmBandit](https://github.com/colmBandit).
-
-<sub><code>$ exit 0</code></sub>
